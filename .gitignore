@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+#Application configuration
+application-dev.yml
+application.yaml
+.env
